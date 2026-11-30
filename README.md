@@ -1,17 +1,18 @@
 # Hypertension-ai-assistant
 
-> An intelligent and friendly AI chatbot that helps users understand and manage **hypertension (high blood pressure)** using the power of **Google Gemini AI** — all wrapped in a beautiful Streamlit interface.
+An intelligent and friendly AI chatbot that helps users understand and manage **hypertension (high blood pressure)** using the power of **Google Gemini AI** — all wrapped in a beautiful Streamlit interface.
 
 ---
 
 ## 🌟 Features
 
-✅ Interactive Chat Interface – Talk with an AI assistant specialized in hypertension.  
+**✅ Interactive Chat Interface – Talk with an AI assistant specialized in hypertension.  
 ✅ Real-Time AI Responses – Uses Gemini API for reliable, grounded information.  
 ✅ Health-Focused Design – Offers lifestyle tips and explanations for hypertension care.  
 ✅ Smart Suggestions – Quick-access buttons for common questions.  
 ✅ Attractive Frontend UI – Stylish chat bubbles, gradient colors, and smooth layout.  
-✅ Custom CSS Styling – Fully customizable design via `gui_style.css`.  
+✅ Custom CSS Styling – Fully customizable design via `gui_style.css`. **
+
 ---
 
 ## 🛠️ Tech Stack
