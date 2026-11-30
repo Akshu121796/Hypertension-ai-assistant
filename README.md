@@ -6,12 +6,12 @@
 
 ## 🌟 Features
 
-✅ **Interactive Chat Interface** – Talk with an AI assistant specialized in hypertension.  
-✅ **Real-Time AI Responses** – Uses Gemini API for reliable, grounded information.  
-✅ **Health-Focused Design** – Offers lifestyle tips and explanations for hypertension care.  
-✅ **Smart Suggestions** – Quick-access buttons for common questions.  
-✅ **Attractive Frontend UI** – Stylish chat bubbles, gradient colors, and smooth layout.  
-✅ **Custom CSS Styling** – Fully customizable design via `gui_style.css`.  
+✅ Interactive Chat Interface – Talk with an AI assistant specialized in hypertension.  
+✅ Real-Time AI Responses – Uses Gemini API for reliable, grounded information.  
+✅ Health-Focused Design – Offers lifestyle tips and explanations for hypertension care.  
+✅ Smart Suggestions – Quick-access buttons for common questions.  
+✅ Attractive Frontend UI – Stylish chat bubbles, gradient colors, and smooth layout.  
+✅ Custom CSS Styling – Fully customizable design via `gui_style.css`.  
 ---
 
 ## 🛠️ Tech Stack
@@ -61,7 +61,7 @@ GEMINI_API_KEY = "your_google_api_key_here"
 streamlit run app.py
 ```
 
-## 🖌️ File Structure
+##  File Structure
 
 ```
 HeartWise-AI/
@@ -78,7 +78,7 @@ HeartWise-AI/
 
 ---
 
-## 💡 Example Questions You Can Ask
+##  Example Questions You Can Ask
 
 * What are the symptoms of hypertension?
 * How can I naturally reduce my blood pressure?
@@ -96,7 +96,7 @@ HeartWise-AI/
 ---
 
 ## ⭐ Contribute
-
 Feel free to  fork in!!!
 ---
 
+## Implemented and debbuged for my internship @ RV 
